@@ -1,0 +1,10 @@
+{
+  "name": "search-fetcher",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DuckDuckGo first-page search fetcher plus source-page extractor",
+  "scripts": {
+    "start": "node ddg-source-fetcher.mjs"
+  }
+}

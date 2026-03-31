@@ -1,0 +1,7 @@
+services:
+  search-fetcher:
+    build: .
+    container_name: search-fetcher
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5099:3000"
